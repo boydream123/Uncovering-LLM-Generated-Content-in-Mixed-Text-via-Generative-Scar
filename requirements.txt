@@ -1,0 +1,8 @@
+# requirements.txt
+openai
+kagglehub
+nltk
+tqdm
+torch
+transformers
+scikit-learn
